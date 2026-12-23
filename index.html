@@ -6,32 +6,25 @@
 <meta name="claude:search" content="A quick-reference page of Tamil Nadu NHM NCD protocols: screening and treatment for hypertension and diabetes, plus breast (CBE) and cervical (VIA) cancer screening. Tabs switch between the four protocols. Looks like a clinical flowchart summary with step cards.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#f3f5f9;--card:#fff;--text:#18212f;--muted:#5d6878;--line:#e5e9f0;--chip:#e9eef6;--shadow:0 1px 2px rgba(20,30,50,.06),0 4px 14px rgba(20,30,50,.06);--refbg:#fdeceb;--refc:#b3261e;--warnbg:#fff4de;--warnc:#9a5b00;
+:root{color-scheme:light;--bg:#ffffff;--card:#fff;--text:#18212f;--muted:#5d6878;--line:#e5e9f0;--chip:#e9eef6;--shadow:0 0 0 1px #e3e7ee,0 1px 3px rgba(20,30,50,.05);--refbg:#fdeceb;--refc:#b3261e;--warnbg:#fff4de;--warnc:#9a5b00;
 --a:#c62828;--a2:#ef6c4a;--soft:#fdecec;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 body[data-t="dm"]{--a:#1565c0;--a2:#42a5f5;--soft:#e7f1fd}
 body[data-t="br"]{--a:#ad1457;--a2:#ec6aa2;--soft:#fce8f1}
 body[data-t="cx"]{--a:#00796b;--a2:#4db6ac;--soft:#e2f4f1}
 body[data-t="lsm"]{--a:#2e7d32;--a2:#7cc576;--soft:#e8f5e9}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f131a;--card:#192029;--text:#e9edf3;--muted:#9ba7b8;--line:#2a3441;--chip:#222b37;--shadow:0 1px 2px rgba(0,0,0,.4);--refbg:#3a1e20;--refc:#ff9a92;--warnbg:#3a2f17;--warnc:#f2bd66;--soft:#2a1d1f}
-:root:not([data-theme="light"]) body[data-t="dm"]{--a:#64a8f0;--a2:#2b6cb8;--soft:#1b2838}
-:root:not([data-theme="light"]) body[data-t="br"]{--a:#f48fb9;--a2:#b04a7c;--soft:#2e1d26}
-:root:not([data-theme="light"]) body[data-t="cx"]{--a:#4fc9b8;--a2:#238073;--soft:#18292a}
-:root:not([data-theme="light"]) body[data-t="htn"]{--a:#ff8a80;--a2:#c4524a;--soft:#2a1d1f}
-:root:not([data-theme="light"]) body[data-t="lsm"]{--a:#7bd88f;--a2:#2f7d45;--soft:#1a2a1f}}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
-header{margin:0;padding:22px 18px 18px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border-radius:0 0 22px 22px}
-h1{font-size:22px;line-height:1.25;margin:0 0 4px;letter-spacing:-.01em}
-.sub{font-size:13px;opacity:.92}
+header{margin:0;padding:22px 18px 16px;background:#fff;color:var(--text);border-bottom:3px solid var(--a)}
+h1{color:var(--a);font-size:22px;line-height:1.25;margin:0 0 4px;letter-spacing:-.01em}
+.sub{font-size:13px;color:var(--muted)}
 nav{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;scrollbar-width:none}
 nav::-webkit-scrollbar{display:none}
 nav button{flex:0 0 auto;border:0;background:var(--card);color:var(--text);padding:10px 16px;border-radius:999px;font:inherit;font-size:15px;font-weight:600;box-shadow:var(--shadow)}
 nav button[aria-selected="true"]{background:var(--a);color:#fff}
 body[data-t="cx"] nav button[aria-selected="true"],body[data-t="dm"] nav button[aria-selected="true"],body[data-t="br"] nav button[aria-selected="true"],body[data-t="htn"] nav button[aria-selected="true"]{color:#fff}
-:root:not([data-theme="light"]) nav button[aria-selected="true"]{color:#10151c}
 main{padding:4px 16px 36px;max-width:720px;margin:0 auto}
 section{display:none}section.on{display:block}
 h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--a);margin:26px 2px 10px;display:flex;align-items:center;gap:10px}
@@ -47,7 +40,6 @@ h2::after{content:"";flex:1;height:1px;background:var(--line)}
 .step:last-child{padding-bottom:2px}
 .step:not(:last-child)::before{content:"";position:absolute;left:15px;top:34px;bottom:2px;width:2px;background:var(--line)}
 .n{flex:0 0 32px;height:32px;border-radius:50%;background:var(--a);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px;z-index:1}
-:root:not([data-theme="light"]) .n{color:#10151c}
 .step>div:last-child{padding-top:3px;font-size:16px}
 .step small{display:block;color:var(--muted);font-size:14px;line-height:1.5;margin-top:3px}
 .card.ref{background:var(--refbg);box-shadow:none;border:1px solid color-mix(in srgb,var(--refc) 30%,transparent)}
