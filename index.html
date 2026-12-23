@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NCD Protocols – MTM Clinic Quick Reference</title>
+<meta name="claude:search" content="A quick-reference page of Tamil Nadu NHM NCD protocols: screening and treatment for hypertension and diabetes, plus breast (CBE) and cervical (VIA) cancer screening. Tabs switch between the four protocols. Looks like a clinical flowchart summary with step cards.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f3f5f9;--card:#fff;--text:#18212f;--muted:#5d6878;--line:#e5e9f0;--chip:#e9eef6;--shadow:0 1px 2px rgba(20,30,50,.06),0 4px 14px rgba(20,30,50,.06);--refbg:#fdeceb;--refc:#b3261e;--warnbg:#fff4de;--warnc:#9a5b00;
+--a:#c62828;--a2:#ef6c4a;--soft:#fdecec;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+body[data-t="dm"]{--a:#1565c0;--a2:#42a5f5;--soft:#e7f1fd}
+body[data-t="br"]{--a:#ad1457;--a2:#ec6aa2;--soft:#fce8f1}
+body[data-t="cx"]{--a:#00796b;--a2:#4db6ac;--soft:#e2f4f1}
+body[data-t="lsm"]{--a:#2e7d32;--a2:#7cc576;--soft:#e8f5e9}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f131a;--card:#192029;--text:#e9edf3;--muted:#9ba7b8;--line:#2a3441;--chip:#222b37;--shadow:0 1px 2px rgba(0,0,0,.4);--refbg:#3a1e20;--refc:#ff9a92;--warnbg:#3a2f17;--warnc:#f2bd66;--soft:#2a1d1f}
+:root:not([data-theme="light"]) body[data-t="dm"]{--a:#64a8f0;--a2:#2b6cb8;--soft:#1b2838}
+:root:not([data-theme="light"]) body[data-t="br"]{--a:#f48fb9;--a2:#b04a7c;--soft:#2e1d26}
+:root:not([data-theme="light"]) body[data-t="cx"]{--a:#4fc9b8;--a2:#238073;--soft:#18292a}
+:root:not([data-theme="light"]) body[data-t="htn"]{--a:#ff8a80;--a2:#c4524a;--soft:#2a1d1f}
+:root:not([data-theme="light"]) body[data-t="lsm"]{--a:#7bd88f;--a2:#2f7d45;--soft:#1a2a1f}}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{margin:0;padding:22px 18px 18px;background:linear-gradient(135deg,var(--a),var(--a2));color:#fff;border-radius:0 0 22px 22px}
+h1{font-size:22px;line-height:1.25;margin:0 0 4px;letter-spacing:-.01em}
+.sub{font-size:13px;opacity:.92}
+nav{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:0 0 auto;border:0;background:var(--card);color:var(--text);padding:10px 16px;border-radius:999px;font:inherit;font-size:15px;font-weight:600;box-shadow:var(--shadow)}
+nav button[aria-selected="true"]{background:var(--a);color:#fff}
+body[data-t="cx"] nav button[aria-selected="true"],body[data-t="dm"] nav button[aria-selected="true"],body[data-t="br"] nav button[aria-selected="true"],body[data-t="htn"] nav button[aria-selected="true"]{color:#fff}
+:root:not([data-theme="light"]) nav button[aria-selected="true"]{color:#10151c}
+main{padding:4px 16px 36px;max-width:720px;margin:0 auto}
+section{display:none}section.on{display:block}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--a);margin:26px 2px 10px;display:flex;align-items:center;gap:10px}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.card{background:var(--card);border-radius:16px;padding:14px 16px;margin:10px 0;box-shadow:var(--shadow)}
+.card b:first-child{color:var(--text)}
+.row{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:first-child{padding-top:2px}
+.row:last-child{border:0;padding-bottom:2px}
+.k{flex:0 0 36%;font-weight:700;color:var(--a);font-size:15px}
+.v{flex:1}
+.step{display:flex;gap:14px;align-items:flex-start;padding:0 0 18px;position:relative}
+.step:last-child{padding-bottom:2px}
+.step:not(:last-child)::before{content:"";position:absolute;left:15px;top:34px;bottom:2px;width:2px;background:var(--line)}
+.n{flex:0 0 32px;height:32px;border-radius:50%;background:var(--a);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px;z-index:1}
+:root:not([data-theme="light"]) .n{color:#10151c}
+.step>div:last-child{padding-top:3px;font-size:16px}
+.step small{display:block;color:var(--muted);font-size:14px;line-height:1.5;margin-top:3px}
+.card.ref{background:var(--refbg);box-shadow:none;border:1px solid color-mix(in srgb,var(--refc) 30%,transparent)}
+.card.ref>b:first-child{color:var(--refc);font-size:15px}
+.card.warn{background:var(--warnbg);box-shadow:none;border:1px solid color-mix(in srgb,var(--warnc) 30%,transparent)}
+.card.warn>b:first-child{color:var(--warnc)}
+.tag{display:inline-block;background:var(--soft);color:var(--a);border-radius:8px;padding:2px 10px;font-size:13px;font-weight:700;margin-right:6px}
+ul{margin:8px 0 2px;padding-left:20px}
+li{margin:5px 0}
+li::marker{color:var(--a)}
+footer{color:var(--muted);font-size:12.5px;padding:0 18px 28px;max-width:720px;margin:0 auto;line-height:1.5}
+@media (max-width:420px){.row{flex-direction:column;gap:2px}.k{flex:none}}
+</style>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAATeklEQVR42uWbd3Rc1Z3HP7e8Gc1IsiTLFi7YBBvTzYZiGxscmkMLJASCCZ0QShxCT3bDCVlDNtmTBULLSYhDDQlZdoGQYGIcenCICwjWprmBMe5Fffp79/72jxnJki3JlrBZ7+475x6NNFfv3fu9v/L9lQf/zy+1G65Jl4bfxc/wu/gZ/V7YZ/o8tZtJowBjlTFXiXOjdwEgAgjKLEHcz4Elu8vmTennUUCqY6Eo2fJ5Z4wu92sExqvdSvSVmocw7oCTrsqPHH+mdWEWpTRK6U915EYpWgsRb2zOIrYMv/AJ5xc8EkPpt9TuIvoVFUMGp1LrP6oY/LnyU255tSiosTLwHu8KnTSkf5qlbZwX12VpzOaxEhLe90WRtg1idxcdcC4MABXEy5Ur5MTYGGsXvcB7f76LTMsmRKT/AChFZc0QcpOuRg09DIkKECQUoHYbAJRSAuDFoW2MfKqReQ99h0KmhYqK8qLHkh4c93b+Lig2fbgK1t9IcPmzYOMgRQ+42wBQurxCYWyMbNMaCpkWJh13Ag8/9SSZTITWZpuNOudABJTCGLMNAF48ZWWG8049lbfnz0Wn1uNrx3QI024DgIgooCLKp0sSoUEpkskkg2uqaUsI2qguku0dlMeLm4iAdB606aop3hfnJBJlJXXQ/6PEoydDrerqDm7UNv7c0LFT0EFMRDyI4J0jFCEMQ8LQdYxcNiQRh2eefpaLzzmX2bNeJBGHXLbrvDAMCUXw3ndrQ3YLCZg+XdStt6rcxQ83XdXWsmm5K+QNShc1WClUpwHgnacyaVn09rtMO/dr5PN5Xpz1LLMXvM3oMaPJ5h1at3vWLf+3O1DPXq+Djq3OKRMU5bY3g6kVInDT1d8mn88z8XOjSKdS3Hzt1Zg+ktvdAoBbb72F6dOn61sOHXrlqjf+qHW8zCNede8uHZVJwysvvMwbr8/hiD1HMPuSyzmwbgh/fWE2f58zl8qkxTv3vwYABbf6O+64b3Cmef3095+7R+Gc6klsRQQLvPDM0yiluG7iZCprBnLtpKNRSvHis38iUOBFPjMAdgqbFPEaSNlYAhHf423b+WBTUyNKaWqTSVQ8XvypFM2NjX1a1KcFQJfWs7MkSYtsP0QX4JgTT8F7x7dnPs0N//4o1/35Gbz3fOHEk3FF67dLAVCl4YGq0k/9WSRYjLW0Zh1nX3Ae5192BSsaG7jrry+zuqWZS79zLaef9VVaM25bUtTDZT+FyItR6kcodaXA7d77O0phre8nae9R510U4VyElLitiOCd4rZfzWDqRZey+uMV7DV6Hw478giymQLSiRp77ynaQ9kpALSLPEaph5zIN4pP43aj1Agncm0nqfp0IJTsgLUBNdZiq+w24uqBL06eQDB5AiGQBuIVsW3mlAPa2HZE+w1Aex4tFmj9H6H3Z4yqGRj+cMrJ9vuznnEb0qlrrDHVkXOXdJaS/giYeI8uqwCE+nl/5/wLL8I5Kd60s26XGJ6IoJQqkp+tvm/nDe+9/RYohQRJENexQtvHk48HWj8den/K2Lo9wpkXfTPYa9hwxg8dZk979MFwRXPTRdaYROTc1/sLglKKKMxSWTea/aZcyZIXZ/DU7367U9QpmHwVvmpPVCHVsTzbB5237Zs/YujwcNYllweDKyrJNjZw4JBhvHzZtOCkh2aESxsbzrbGSOTcOf21CUppXJjjkDNuYuQRpxOmm1BbRzl9kihHvKKWt+woGtIZrDY7rAKqXfSt1o+H3p9y+NBh4exLrwxqEwnCfI4yG6OQy/C5gbW8+M1vBcc/+KtweWPDVGtMtqQOFnD9WX2Uz1Az8hCCRBXiwt6jqd42YQKiTDOysqHPRlABzhrzQOTcmQcNrgufu+SKoDaRJCzkMVojCFYbwlyOETUDef4bVwTHPXBfuLKl+WKjVKMTuYEtEWtfzD/aBuTaGnjr8ZtpXvN+SaWlm0Wqkofo5hulqBk5loNPvQ5lLURhF7h6A8CIiNda3xo5982RVdXhrIuLYh/mcxjd1SYbrSnksuw9aDCzLr4s+MIDvwwbMpnrrdarI+/v3B4IxsQKQOiiAuIdghDEyqj//ff5eP5Tn0r3N3/4BuJC9PHTkWwzuLA4IG97E32llNNw5LABVX7Whd9QI2trCbPZbTbfgaY2FDIZDhy2J38892I75ZFfR6H3PzPGLHPOzSzZhG6jlLZ9h7ZSv7Ypn2qoDnNtEktWqyiXZuPyBcTLyrjrkecYOKiOKAxRSuFcxIDqKp58dAaP3X8nl179A06fehGtzS0YYxERYrE4a9es5LuXnsbapfOxk7JoEyDpTSLZZgU0dAuAVkq8SCh3zBjU0rR+eOi9GlRRqaNeNt8BgjEU0imO3m9/9dAZZ+vzn3rcW5HfAeOApWxb9ipS6fr6EKU+LKSb905tXiWDR+1BlC9aa6MVYw44hMqqarxzKCByEQNrE9QOqkO8Y9DgIeyz/2iaGrJYYxHA2oDyygFYHDkHgYvQQQJp+kQIMwqlPtDdUdzxw4cnquLx4/Mtmx6rqh540KBE0keFgtZ6x5izNYZCqo3zJkzSN00+ViLvB1itHwfinWj0NpRcm2AOwMalr4u2AUobgniCQj5k47rVIEI61UoulyWXzZDNeMKwAEAYFshmPLlshlwuS7qtBRDWr11FwSskSOAxoCz+47lFg2HiL+tuKjTyxpo1M1ry+ZfmrFxxog8LUogio1XfaL7RhjCd4l9PPs1MGTU6irw/NFDqtpIKmG4MOUbZPwGy6o0/mUK6GVtWybCxU4hcxL/d/B1SrU0kk+VFKWjPEm3FIYrq4SivHEDj5g3c/s/X4L3HjjkWYknINCCLn9NAHm3/oLfafBRoPdWLXLhXdU144JBhnihSRql+eN8tTO3hM79ua5PJKIJr4sZMKRlDu1VQpcMws1Ap/Vrr+uWsXjjbKa3Zb8qV1I2ZwKI353D9pWeQzaSprKrCGEMQKHQp6DHGEgTFzPCA6mpaW5q47pLTWbxoAckxk+GwC0Bp/PuznDSvVij9PIXUYr1VmF3r4V4B/+CXzzTDamu1i6Jec2o9FjrEY42BKGLPuj2YcdpXtYhI5P2vgGQJhM61OgVorYMfoZR6d+Ydkm1aT5AYwKQrH2CPfSfyTv3rXH/pV/hw6fu0tbbS2NBCNlssn2WzaRobWki1trLs/YVcd/HpLH7nTUYcfCxVZ9+LC5LQvAr/+i8EpcDon3RmeQZwgTG/DJ2bdvlh46Jfn3O+LaTTWN33iFlEMPEyonyOrIvwXihLJJj62CNu5tLFJmbMT/c74IAfp1IpW1FREa2LIrXp/fdTW4iLeUycO2/450+NjrpihvVRniifZe79V7Bh6VwAysuTIEI+nyNyQmA1sVgclCKdzgCw19jjqJ16D//VIhgTED3xrVA+ei1AmfsRdwVgVDtdLQ+Cg7JR9HZtIqneu+ZGXZssV945+qr7XgQbj/Pom/P58asv0ZhqK5a1lCZyjlYXtZ/2uk6SJ6XfbwBeA2qUNvPFuzGjJ18YHX7uT6x4T5htZelL97P23ZfIZ1NFsqQ1Wmu898XUt1LEkgMYfeiJVB55CXNbbLETYtbNkX/nDxZt3sW7iUAGkHYAnNX6ycj7s+4++Uvu2uNONIV0qs+n70WwQcBHmzezz923IUYzZNiwYn5OikYq6JKoKGIRec/GtWvwzq0EDgCywP5Km1fEuyF7Hn5aePjUfwkSNUMR7wizbR3VoG3JsFBmDBslwZxNBaLmNchfbgn9spcDtPkE744FVnRQfMBVxGIHpAqFM0ZWVfvLxk00Lrd9f989Jxcwhk9amxGEM86ayozf/oamVAFjbXGGdLX8TqDZa7nwmPEsf3fhHgMHDqxtbGxcAywW745X2jy9uv7Z/ZpWLnIHn34jww85ycSSVfioQJE1+nYXULQ5JsYHaVi0dgOy5Hknf7tXSev6AG0W4d2Zpc13EDILEDp3OWCumjAxKq+o1P05/a1psQKCWJx4LCAWVyUAtgr6gKwTAhRBEKhOQZMAAfCBeDdJGXtPevMnF8x/+Fqqhh/AiMNOo27fiVQO3gtbVoHSFvGOjc1NfLBiGRuWvI5a8hdk83JTMioP4t0NQOvWbNTuAeUbnDurPIhxwdjPaynk+6z33UVnUsz04kSKBcxu7qmBbAROmVL5u4tbd6UpjeKiC40xv/Nevtey5oPjW9Z8UMyNBOUkqgZjY2WE+SzZxo0g2XbD4lH6BbS6Dede7vTILlRct8ViXwBGHj9qtAwbNFhHYfipAaAbctLdcCjyXvXWqdSeH9fOub+I+Cm2rOwopU1TEItLXV21SHod2Q1LILOBocNrJYjFRLTZSJAch/iTS5s3nfhGV9bqnDsZ4LR99/eitdlp2cwdSDG1uqINMDsmUBZwYTY7TymVGTRkRM3v574jUaFALpslkUwgKPn6hAN1w4b1bUqyb8mWlrseo1BbcG4CwPjhI5SKop16+r1tPushEyn0judJHCCD9t+/slg/EIJYjKqaCrwDY6GlMdWuSnr06NHx5cuX57eXiLECo2oSCUZUVytKkdau3nzOQ3Ooit0bfRQ5G493iLF3jkJBcKHDxswWjwBUVVXtUBOkBapryhIMiMWVdPGtO7X41xEDtzloi1RHENBflTMKamMQjylCDbFAkYr3vdJjAWu1Lvp96ftyvEhHIdKJR3mPK51Ee1EjH0WkHWScIpSuixQRtNLtoov33pbW1Tlv0G0SJVAQ0wI4YtoS9OPsLJDLRlGi4D1lxvQJBCkxP4LYlmJGIkFNIln81cbx1uKrLEZDZefKSicLF5RKXoCMHDlyc3Nzc9RbUWYL+MWcf0VlnDDsX+OvBTY3pNMjmlpaZGhdnaJQ2CE1EBFMLMZ7a9fw5AfvkosiPGCMYVVzM8YY3pr7N276p5sIC754yoB3UTHLY0xHQUO8Z93KFRhjYosXL749CIJUp36ABu/9I8CGbfOImmw2x4LX6/n8uPHofjRUWq3U4kwUjlj+4UcyNFGufDwoqkMvXRpeBGMDlm7cwFEP3EdLPtftvI+XLeah237al3pj4Jyb1s33FwETgVYfRQogiiIGDIjzmxkP8o/fuoxfPvafnD71bJzrW/LZxox5LRdFX3x13WqZPGJv8BFUDYBkGeiS1EnXmlp7xDd7+VJa8jnOOf8ivnTGl2nLhRhtEMB5j9Kq2NomAtawcu1m7vjeVQyqq+Ofb7sLbcwW3XeuaA+0jjqKmnHDQ3fe6xfOm3NgPB4/Ip/Pv+wKhWL6TGva2nKMm3Q0V1z/Xf7hiHGkWlN9lgJbptTMHEx/YsVy+4PDJ2KcQ21uhCBAEmVQFgNrwXSqu4lAGOJLyZJxk4/hgq+dxaYe8uwKKADLNhW47cZpVNcM5Lzzzsb1UrGOSuO151/xC+fN8SYej5HPb5lkLeWVZUwYux+T77ydAtAQ0l3M0TsAzWG4UCs1953GzUe/supjf8LeY0yUz2GiCNXaBm2q2FXfUXhUKOcgHodUBhEhk07RGEU0pQrY7hYgQloZWpqK3RtRFNGUiTq8xTaACWRChx8QUCiqV4cBlIYGBUhba0v04M/vE2utCsOQIAgo5PM+k07rvnhXCxDX+u6sc5Nvrp/HCXuN2hKrdZw4EHU6L+8hFt9inrXGWIsxHmO2BcB5IcIUw9VSfGCsBed7JEthpIhZuw0zbWpqioB4c2Ojvfmab/e0r1h9fb3fkYYNC+isc380Si2Yt3Hd+F8srHdXHX6kKWRSBJ2KiF08Qx/IUjvn92bHiI8CQilS5XjX+e0fM8AFwGGxsrKtNymFXE4D80vcYbuPbM/MOi0yDaUWfHfBHDmibohM2HOkKmQzXUHoB+3Nlzh/zOy4XLZGxT5A1fNtZwOzC7ncjkTm212jA0wIbymlbsw5Z7/y/DPRuxvXE0uUE3rXL7qqSyfZHClE7djJa6AlUuT8do/OtLPYHobpyzrbqaaNvL/HKHX3hmwmOH7mE9FLKz+UWLKiGE96v0NAqE4n3xgqnGxfEdutVlMEabdDfN51chTdDddXANpvapzI9UapOzblsvakPz+lfjT31SgtQpBIorXGiRD5Yqan3YcjUjSM4gmdp6ng2ZwXIueLb3x0Gl0MqRT/lo48mwrFWEGXWGb7fJFdm6GwW+mLL4HwPa31Euf9z6bXzxvw++VL5LpDDvNn7j1G11VUKitAPE68ZPFVECfSmlxQhtPgLCQ6lVtEIIhDIlle6vPRSJkmH2oKvqgqLoco8SICxmodBHGSmmKssRO7zrbXICHtkuC9fwCYY5X6yZKWprOmzXnJ/PCNv3PssBH+qLph/tAhQ1nZ1qIAln24ggXLltHSGBFYs43+FkvVmg3rNiAikkqlmP/mYoXWKCm60T1H7WPKyrVSCpo2Z2XdJx/7AdWWxg3rPRC4KOKzvjoMSZm1k6xSDwPr6eGVNAWiVM+vrHX3nVJKjDGitJZzpl2bfSeSRfUpt2jcMScISrVn6ARoBob2UFn+1LmKHbERHqCKqprQ5MZ55Q4PndvXiexRKnnvaLIYoB6oAPbvBAbAvcDM0ucbgVNL0tgC/AyYx65/pbZXaTDbSf92bjHoYfSA/1YvNagS5d6KcO2SbJ3qx3xN1x7Avhoo3cv/+c59CltVrne7F53/T1z/DVAMnS8kMLoWAAAAAElFTkSuQmCC">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+</head>
+<body data-t="htn">
+<header>
+<h1>NCD Protocols – Quick Reference</h1>
+<div class="sub">Tamil Nadu NHM · NPCDCS / MTM clinic · Screening from Operational Guidelines Ch. VII; treatment from revised posters</div>
+</header>
+<nav id="tabs" role="tablist">
+<button role="tab" data-t="htn" aria-selected="true">🫀 Hypertension</button>
+<button role="tab" data-t="dm" aria-selected="false">🩸 Diabetes</button>
+<button role="tab" data-t="br" aria-selected="false">🎀 Breast (CBE)</button>
+<button role="tab" data-t="cx" aria-selected="false">🔬 Cervix (VIA)</button>
+<button role="tab" data-t="lsm" aria-selected="false">🥗 Lifestyle (LSM)</button>
+</nav>
+<main>
+
+<section id="htn" class="on">
+<h2>Screening (age ≥18)</h2>
+<div class="card">
+<div class="row"><div class="k">&lt;120 and &lt;80</div><div class="v">Non-hypertensive. LSM, rescreen in 1 year.</div></div>
+<div class="row"><div class="k">120–139 / 80–89</div><div class="v">High normal (pre-HT). LSM, recheck in 2 months.</div></div>
+<div class="row"><div class="k">140–159 / 90–99</div><div class="v">Probable Stage I. History, baseline tests, LSM; recheck after 1 week by Medical Officer.</div></div>
+<div class="row"><div class="k">≥160 / ≥100</div><div class="v">Probable Stage II. Physician assessment before treatment.</div></div>
+</div>
+<h2>Treatment (uncomplicated)</h2>
+<div class="card warn"><b>Start:</b> open MTM clinic card for newly detected HT (SBP ≥140 and/or DBP ≥90). Tests at initiation: Hb, blood sugar, serum cholesterol, serum creatinine, ECG, urine albumin. <b>Target:</b> &lt;140/90. Review every 30 days; check compliance before each step-up.</div>
+<div class="card">
+<div class="step"><div class="n">1</div><div><b>Amlodipine 5 mg</b> OD</div></div>
+<div class="step"><div class="n">2</div><div><b>Amlodipine 10 mg</b> OD</div></div>
+<div class="step"><div class="n">3</div><div>Add <b>Telmisartan 40 mg</b> OD<small>Baseline Sr creatinine; repeat every 3 months for first 6 months, then yearly. Creatinine ≥1.5 mg/dl: refer.</small></div></div>
+<div class="step"><div class="n">4</div><div><b>Telmisartan 80 mg</b> OD</div></div>
+<div class="step"><div class="n">5</div><div>Add <b>Chlorthalidone 6.25 mg</b> OD<small>Monitor Sr sodium, especially in the elderly (hyponatremia).</small></div></div>
+</div>
+<div class="card"><b>Notes</b><ul>
+<li>Switch Step 1 to Step 3 on physician's opinion for: amlodipine pedal edema, young patient, diabetic with HT, CAD.</li>
+<li>Consider aspirin and statins for high-risk patients (smoking, tobacco chewing, alcohol, high cholesterol, family history of sudden cardiac death/MI).</li>
+<li>Existing patients on old protocol: if under control continue; if not, refer to physician.</li></ul></div>
+<div class="card ref"><b>Refer to higher institution</b><ul>
+<li>Target BP not achieved after all steps</li>
+<li>SBP ≥180 and/or DBP ≥110</li>
+<li>Newly detected with breathlessness, chest pain, PND or swelling of legs</li>
+<li>Complicated HT: stroke, MI, renal failure, acute pulmonary edema, hypertrophic cardiomyopathy</li></ul></div>
+</section>
+
+<section id="dm">
+<h2>Screening</h2>
+<div class="card">
+<div class="row"><div class="k">Age 18–29</div><div class="v">Diabetes risk score (max 9). Score &lt;5: no risk, LSM, rescreen in ~1 year. Score ≥5: do RBS.</div></div>
+<div class="row"><div class="k">Age ≥30</div><div class="v">Go straight to RBS.</div></div>
+<div class="row"><div class="k">RBS &lt;110</div><div class="v">Non-diabetic. LSM, rescreen by age group.</div></div>
+<div class="row"><div class="k">RBS 110–199</div><div class="v">FBS and 2-hr PPBS after 8–12 hr overnight fast (ideally OGTT, 75 g glucose).</div></div>
+<div class="row"><div class="k">RBS ≥200</div><div class="v">With symptoms: diabetes. Without: reconfirm with FBS and PPBS.</div></div>
+<div class="row"><div class="k">FBS ≥126 or PPBS ≥200</div><div class="v">Diabetes. MO/physician assesses for treatment.</div></div>
+<div class="row"><div class="k">FBS 100–125, PPBS &lt;140</div><div class="v">IFG (prediabetes). LSM, annual follow-up.</div></div>
+<div class="row"><div class="k">FBS 100–125, PPBS 140–199</div><div class="v">IGT (prediabetes). LSM, annual follow-up.</div></div>
+<div class="row"><div class="k">FBS &lt;100 and PPBS &lt;140</div><div class="v">Non-diabetic. LSM, rescreen by age group.</div></div>
+</div>
+<h2>Diabetes risk score (age 18–29)</h2>
+<div class="card">
+<div class="row"><div class="k">1. Gender</div><div class="v">Female 0 · Male 1</div></div>
+<div class="row"><div class="k">2. Past h/o GDM</div><div class="v">No 0 · Yes 1</div></div>
+<div class="row"><div class="k">3. Family h/o DM</div><div class="v">No 0 · Yes 2</div></div>
+<div class="row"><div class="k">4. Hypertension diagnosed (past/current visit)</div><div class="v">No 0 · Yes 1</div></div>
+<div class="row"><div class="k">5. Exercise ≥150 min/week</div><div class="v">≥150 min/week 0 · &lt;150 min/week 1</div></div>
+<div class="row"><div class="k">6a. Waist circumference (male)</div><div class="v">≤90 cm 0 · 91–100 cm 1 · &gt;100 cm 2</div></div>
+<div class="row"><div class="k">6a. Waist circumference (female)</div><div class="v">≤85 cm 0 · 86–95 cm 1 · &gt;95 cm 2</div></div>
+<div class="row"><div class="k">6b. BMI</div><div class="v">18.5–24.9 kg/m² 0 · 25–29.9 1 · ≥30 2</div></div>
+</div>
+<div class="card warn"><b>Maximum score is 9</b> for both males and females. <b>Score &lt;5:</b> no risk, LSM, rescreen in about a year. <b>Score ≥5:</b> proceed to RBS.</div>
+<h2>Treatment (without complications)</h2>
+<div class="card warn"><b>Diagnosis:</b> FBS ≥126, RBS &gt;200 with symptoms, OGTT 2-hr &gt;200, HbA1c &gt;6.5% (venous). <b>Targets:</b> FBS &lt;110, PPBS &lt;180, HbA1c &lt;7%. Review every 30 days; check compliance before each step.</div>
+<div class="card">
+<div class="step"><div class="n">1</div><div><b>Metformin SR 500 mg</b> 1-0-1<small>Immediately after food. If GI side effects, stop for 2 weeks, then restart.</small></div></div>
+<div class="step"><div class="n">2</div><div><b>Metformin SR 500 mg</b> 2-0-2</div></div>
+<div class="step"><div class="n">3</div><div>Add <b>Glimepiride 1 mg</b> 1-0-0<small>30 min before breakfast. Avoid on fasting or skipped-meal days. Check for hypoglycemia at every visit.</small></div></div>
+<div class="step"><div class="n">4</div><div><b>Glimepiride 2 mg</b> (2 tablets once daily)</div></div>
+<div class="step"><div class="n">5</div><div>Add <b>Sitagliptin 100 mg</b> OD<small>30 min before breakfast.</small></div></div>
+</div>
+<div class="card"><b>Notes</b><ul>
+<li>If hypoglycemic symptoms (sweating, confusion, palpitations, dizziness) appear, skip to Step 5: Metformin SR 500 mg two tablets twice daily after food plus Sitagliptin 100 mg after breakfast.</li>
+<li>Standard metformin may be used until SR metformin is supplied.</li>
+<li>Existing patients on old protocol: if under control continue; if not, refer to physician.</li></ul></div>
+<div class="card"><b>Annual screening for complications</b><ul>
+<li>Retinal changes: diabetic retinopathy, refer to ophthalmologist</li>
+<li>Loss of sensation in sole of foot: neuropathy, refer to physician</li>
+<li>Urine protein ≥1+ and serum creatinine ≥1.3: nephropathy, refer to physician</li></ul></div>
+<div class="card ref"><b>Refer to higher institution (with HbA1c result)</b><ul>
+<li>Target not achieved after Step 5: send HbA1c sample to nearest Hub via IELS</li>
+<li>Blood sugar &gt;300 mg/dl or HbA1c &gt;9%</li>
+<li>Uncontrolled infection or comorbidity: CAD, CKD, diabetic foot ulcer, urine ketones</li>
+<li>Pregnancy</li></ul></div>
+</section>
+
+<section id="br">
+<h2>Breast cancer screening (women ≥30)</h2>
+<div class="card"><span class="tag">High risk</span> Family history of breast, ovarian or colon cancer
+<ul>
+<li>Staff nurse does CBE, then refer to surgeon/gynecologist.</li>
+<li>Surgeon does CBE and chooses mammography and/or USG breast. Mammography preferred at &gt;40 years; USG preferred at &lt;40 years or dense breasts.</li>
+<li><b>Normal:</b> repeat CBE after 1 year.</li>
+<li><b>Benign / inflammation:</b> reassurance, treatment, follow-up at surgeon's discretion.</li>
+<li><b>Suspicious / abnormal:</b> FNAC or USG-guided / core needle biopsy, then HPE.</li></ul></div>
+<div class="card"><span class="tag">Non-high risk</span> Clinical breast examination by staff nurse
+<ul>
+<li><b>Normal:</b> follow up after 3 years.</li>
+<li><b>Abnormal</b> (hard/fixed lump, nipple retraction or distortion, skin dimpling or retraction, ulceration, blood-stained discharge): refer to surgeon/gynecologist for mammography and/or USG breast.</li>
+<li><b>Other lumps / other discharges:</b> refer to surgeon/gynecologist.</li></ul></div>
+<h2>After biopsy and HPE</h2>
+<div class="card">
+<div class="row"><div class="k">Benign</div><div class="v">Reassurance, treatment, follow-up at surgeon's discretion.</div></div>
+<div class="row"><div class="k">Suspicious</div><div class="v">Repeat core needle / open biopsy, then HPE.</div></div>
+<div class="row"><div class="k">Malignant</div><div class="v">Metastatic workup and treatment at oncology centre.</div></div>
+</div>
+<div class="card"><b>Tumour board:</b> constituted in the Medical College Hospital; plans and coordinates a tailor-made treatment plan for each patient.</div>
+</section>
+
+<section id="cx">
+<h2>Cervical cancer screening (women ≥30)</h2>
+<div class="card warn"><b>VIA screening:</b> use only 5% acetic acid. Lugol's iodine is kept for rare cases where the acetic acid result is equivocal.</div>
+<div class="card">
+<div class="row"><div class="k">VIA negative</div><div class="v">Follow up after 3 years.</div></div>
+<div class="row"><div class="k">VIA positive</div><div class="v">Colposcopic evaluation per IFCPC: adequacy, visibility of SCJ, type of TZ.</div></div>
+</div>
+<h2>Colposcopy findings</h2>
+<div class="card">
+<div class="row"><div class="k">Normal</div><div class="v">Follow up after 3 years.</div></div>
+<div class="row"><div class="k">Abnormal: minor (Grade I) or major (Grade II)</div><div class="v">Swede scoring:<ul>
+<li>&lt;3: observation, repeat colposcopy every year</li>
+<li>3–8: multiple ectocervical biopsies</li>
+<li>9–10: excisional biopsy (LLETZ) at MCH</li></ul></div></div>
+<div class="row"><div class="k">Suspicious for invasion / non-specific</div><div class="v">Biopsy.</div></div>
+<div class="row"><div class="k">Miscellaneous</div><div class="v">Manage per specific condition.</div></div>
+</div>
+<h2>Swede score</h2>
+<div class="card"><b>Action by total score (from the protocol, max 10)</b>
+<div class="row"><div class="k">&lt;3</div><div class="v">Observation; repeat colposcopic evaluation once every year.</div></div>
+<div class="row"><div class="k">3–8</div><div class="v">Multiple ectocervical biopsies, then HPE.</div></div>
+<div class="row"><div class="k">9–10</div><div class="v">Excisional biopsy (LLETZ) at MCH, then HPE.</div></div>
+</div>
+<div class="card"><b>How the score is built</b> (standard Swede score; not printed in the uploaded protocol). Five colposcopic signs, each scored 0–2:
+<div class="row"><div class="k">Acetowhite uptake</div><div class="v">0 none or transparent · 1 shady, milky, not transparent · 2 distinct, opaque white</div></div>
+<div class="row"><div class="k">Margins and surface</div><div class="v">0 diffuse · 1 sharp but irregular or jagged · 2 sharp and even, with a surface level difference</div></div>
+<div class="row"><div class="k">Vessels</div><div class="v">0 fine, regular · 1 absent · 2 coarse or atypical</div></div>
+<div class="row"><div class="k">Lesion size</div><div class="v">0 &lt;5 mm · 1 5–15 mm or 2 quadrants · 2 &gt;15 mm, 3–4 quadrants, or endocervical extent not fully visible</div></div>
+<div class="row"><div class="k">Iodine staining</div><div class="v">0 brown · 1 faint or patchy yellow · 2 distinct yellow</div></div>
+</div>
+<h2>After biopsy and HPE</h2>
+<div class="card">
+<div class="row"><div class="k">CIN I/II/III, Type I TZ</div><div class="v">Cryotherapy / thermal ablation.</div></div>
+<div class="row"><div class="k">CIN I/II/III, Type II/III TZ</div><div class="v">Refer to tertiary care hospital for LLETZ by gynecologists.</div></div>
+<div class="row"><div class="k">Micro-invasive / invasive</div><div class="v">Refer to tertiary care hospital for multidisciplinary oncology workup.</div></div>
+</div>
+</section>
+
+<section id="lsm">
+<h2>Advice on lifestyle modification (LSM)</h2>
+<div class="card warn"><b>Give to all patients</b> at screening and at every treatment visit, for both hypertension and diabetes (source: HT screening protocol, PDF p. 98).</div>
+<div class="card">
+<div class="row"><div class="k">1. Healthy diet</div><div class="v"><ul><li>Eat ≥5 servings of fruits and vegetables per day.</li><li>Reduce intake of saturated and total fat, including dairy products. Avoid fried foods and limit oil use to 400–450 g per person per month.</li></ul></div></div>
+<div class="row"><div class="k">2. Physical activity</div><div class="v">Regular activity equivalent to 150 minutes of brisk walking per week (30–40 minutes/day).</div></div>
+<div class="row"><div class="k">3. Weight reduction</div><div class="v">Maintain ideal body weight (BMI 18.5–24.9).</div></div>
+<div class="row"><div class="k">4. Salt reduction</div><div class="v">Not more than 5 g (1 teaspoon) of sodium chloride per day.</div></div>
+<div class="row"><div class="k">5. Tobacco cessation</div><div class="v">Stop all tobacco use and avoid second-hand smoke.</div></div>
+<div class="row"><div class="k">6. Avoid alcohol</div><div class="v">Avoid alcohol intake.</div></div>
+<div class="row"><div class="k">7. Stress reduction</div><div class="v">Practise stress reduction such as meditation, yoga and work-life balance.</div></div>
+</div>
+</section>
+
+</main>
+<footer>Sources: NCD-MTM Operational Guidelines, Ch. VII (screening); NHM Tamil Nadu revised treatment posters for DM and HT (treatment). Clinical reference only; follow the original protocols and physician judgement.</footer>
+<script>
+(function(){
+var tabs=document.querySelectorAll('#tabs button'),secs=document.querySelectorAll('section');
+function show(id){
+ var ok=false;secs.forEach(function(s){var m=s.id===id;if(m)ok=true;});
+ if(!ok)id='htn';
+ secs.forEach(function(s){s.classList.toggle('on',s.id===id)});
+ tabs.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===id)});document.body.setAttribute('data-t',id);
+ window.scrollTo(0,0);
+}
+tabs.forEach(function(b){b.addEventListener('click',function(){location.hash=b.dataset.t;show(b.dataset.t)})});
+window.addEventListener('hashchange',function(){show(location.hash.slice(1))});
+if(location.hash)show(location.hash.slice(1));
+})();
+</script>
+</body>
+</html>
